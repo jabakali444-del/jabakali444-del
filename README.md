@@ -1,49 +1,28 @@
-<h1 align="center">Hi 👋, I'm Ali Jabak</h1>
-<h3 align="center">Computer Science Student | Future AI Engineer 🤖</h3>
+# Ali Jabak
 
----
+**Computer Science student · Software Engineering · Cloud & Applied AI**
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=AI+Enthusiast;Machine+Learning+Developer;Future+AI+Engineer;Always+Learning+New+Things&center=true&width=500&height=50">
-</p>
+[LinkedIn](https://www.linkedin.com/in/ali-jabak-) · [Email](mailto:jabakali444@gmail.com)
 
----
+## About
 
-## 🚀 About Me
-- 🎓 Computer Science Student at Antonine University  
-- 🤖 Passionate about Artificial Intelligence & Machine Learning  
-- 🔭 Currently working on AI projects (Fake News Detection, Smart CV Analyzer)  
-- 🌱 Learning TensorFlow, Deep Learning & NLP  
-- 🎯 Goal: Become AI Engineer  
-- 📫 Reach me: jabakali444@gmail.com  
+I’m a Computer Science student at Université Antonine, graduating in 2027. My projects span mobile development, full-stack applications, Azure cloud, and applied machine learning. At TechTalks, I lead the RouteBook team, coordinating sprint work and contributing to the distributor sales and inventory application.
 
----
+## Selected projects
 
-## 🌐 Connect with me:
-<a href="http://linkedin.com/in/ali-jabak-" target="_blank">LinkedIn</a>
+| Project | What I worked on | Stack |
+| --- | --- | --- |
+| **CampusGo** | Built a mobile prototype for browsing campus stores, scheduling orders around class breaks, and tracking simulated deliveries. | React Native, Expo, JavaScript |
+| **RouteBook** | Lead a team building a distributor sales and stock management app. My development work focuses on the customer sale flow and inventory updates. | Next.js, PostgreSQL, Prisma |
+| **TireShopCloud** | Built an Azure project around a tire shop workflow, with queued work-slip requests, cloud storage, and CI/CD. | Azure App Service, Azure Functions, Azure Storage, Azure DevOps |
+| **Smart CV Analyzer** | Built a Streamlit application for analyzing résumés. | Python, Streamlit |
+| **Fake News Detection** | Built a text classification project for identifying potentially misleading news articles. | Python, machine learning, NLP |
 
----
+## Technologies
 
-## 🛠️ Languages and Tools:
-<img src="https://skillicons.dev/icons?i=java,python,cpp,js,html,css,mysql,react" />
-
----
-
-## 📊 GitHub Stats:
-<img src="https://github-readme-stats.vercel.app/api?username=jabakali444-del&show_icons=true&theme=tokyonight" />
-
----
-
-## 🔥 Most Used Languages:
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jabakali444-del&layout=compact&theme=tokyonight" />
-
----
-
-## 🧠 Featured Projects:
-- 📰 Fake News Detection (ML + NLP)  
-- 📄 Smart CV Analyzer (Python + Streamlit)  
-
----
-
-## ⚡ Fun Fact:
-I love building AI projects 🚀
+| Area | Tools |
+| --- | --- |
+| **Languages** | JavaScript, Python, SQL, Java, C++ |
+| **Web and mobile** | React, React Native, Expo, Next.js, HTML, CSS |
+| **Data and databases** | PostgreSQL, Prisma, MySQL, Streamlit |
+| **Cloud and development** | Microsoft Azure, Azure DevOps, Git, GitHub |
