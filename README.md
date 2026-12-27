@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Ali Jabak</h1>
-<p align="center"><strong>Computer Science Student at Université Antonine · Class of 2027</strong></p>
+<p align="center"><strong>Computer Science Student </strong></p>
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&amp;size=21&amp;pause=1200&amp;color=58A6FF&amp;center=true&amp;width=520&amp;lines=Mobile+%26+Full-Stack+Development;Microsoft+Azure+%26+CI%2FCD;Applied+AI+%26+Machine+Learning" alt="Mobile and full-stack development, Microsoft Azure, and applied AI" />
 </p>
